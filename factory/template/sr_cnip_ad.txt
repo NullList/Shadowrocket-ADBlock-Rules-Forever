@@ -4,6 +4,7 @@
 # 包含广告过滤
 #
 
+RULE-SET,https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/shadowrocket/global.list,美国AI节点组
 DOMAIN-SUFFIX,ampproject.org,PROXY # Google AMP issue#237
 
 {{manual_proxy}}
